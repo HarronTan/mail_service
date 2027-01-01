@@ -37,8 +37,6 @@ export async function detectCategoryUsingAI(description, categories) {
   });
 
   const text = (result.text ?? "").trim();
-  console.log("AI output");
-  console.log(text);
 
   let json;
   try {
